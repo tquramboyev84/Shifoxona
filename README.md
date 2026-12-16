@@ -1,0 +1,1 @@
+# mehrmedical-sog-liq-saqlash
